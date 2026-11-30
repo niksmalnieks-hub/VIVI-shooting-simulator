@@ -39,7 +39,12 @@ Galvenās mehānikas ir:
 
 
 ## Īss tehniskais plāns C++
-
+Spēle tiks izstrādāta C++
+Mainīgie būs:
+- lvl up
+- Damage
+- Pārvietošana
+  
 ## Minimālā spēlējamā versija un darba plāns
 Funkcijas pirmajā spēlējamā versijā būs- Menu kur spēlētājs var izvēlēties New Game vai Continue, pārvietošana, uzbrukšana un GEAR select.
 |Posmi|Rezultāts|
@@ -57,6 +62,7 @@ Papildu idejas, ko pievienošu vēlāk ir endless mode un veikalu kur var iegūt
 |spēlētāja darbība|...|
 |Beigu Stāvoklis|...|
 
+Velāk pēc visas spēļu izveides, testēšu visu.
 ## Avoti
 - Iedvesma spēle: https://www.taito.co.jp/en/mob/0000030019
 - VIVI :https://vivi.lv/lv/
