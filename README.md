@@ -36,7 +36,7 @@ Galvenās mehānikas ir:
 -Izvēlēšana menu
 
 ## Spēles ekrāna makets
-
+![Vivifight](./Vivifight.png)
 
 ## Īss tehniskais plāns C++
 Spēle tiks izstrādāta C++
